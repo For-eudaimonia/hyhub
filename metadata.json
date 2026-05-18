@@ -1,0 +1,8 @@
+{
+  "name": "LinkLocker",
+  "description": "Campus lost and found system with smart locker integration and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
